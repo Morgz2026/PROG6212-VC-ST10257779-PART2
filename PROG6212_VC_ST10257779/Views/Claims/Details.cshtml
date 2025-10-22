@@ -1,0 +1,17 @@
+@model PROG6212_VC_ST10257779.Models.Claim
+@{
+    var lecturer = (PROG6212_VC_ST10257779.Models.Lecturer)ViewBag.Lecturer;
+    var docs = (IEnumerable<PROG6212_VC_ST10257779.Models.SupportDocument>)ViewBag.Documents;
+    var approvals = (IEnumerable<PROG6212_VC_ST10257779.Models.Approval>)ViewBag.Approvals;
+}
+<h2>Claim #@Model.Id</h2>
+<p><strong>Lecturer:</strong> @lecturer.FullName (@lecturer.StaffNo)</p>
+<p><strong>Period:</strong> @Model.Month/@Model.Year</p>
+<p><strong>Total:</strong> R @Model.Amount</p>
+<table class="table">
+<thead><tr><th>Role</th><th>Status</th><th>Actioned</th></tr></thead>
+<tbody>
+@foreach (var a in approvals)
+{ <tr><td>@a.Role</td><td>@a.Status</td><td>@(a.ActionedAt?.ToString("g") ?? "-")</td></tr> }
+</tbody>
+</table>

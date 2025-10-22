@@ -1,0 +1,10 @@
+:root{--bg:#0e1630;--primary:#00e6d4;--text:#e5eefc}
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:var(--bg);color:var(--text);font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif}
+.waves{position:fixed;inset:0;overflow:hidden;z-index:-1;background:linear-gradient(180deg,#0e1630 0%,#0a1026 100%)}
+.wave{position:absolute;left:50%;width:200vw;height:200vw;background:radial-gradient(60% 60% at 50% 50%,rgba(0,230,212,.15),transparent 70%);opacity:.6;animation:drift 22s linear infinite}
+.wave1{top:-120vw;transform:translateX(-50%)}.wave2{top:-100vw;transform:translateX(-60%);opacity:.35}.wave3{top:-140vw;transform:translateX(-40%);opacity:.22}
+@keyframes drift{from{transform:translateX(-50%) rotate(0)}to{transform:translateX(-50%) rotate(360deg)}}
+.login-card{position:relative;max-width:420px;margin:10vh auto;padding:32px;border-radius:20px;background:linear-gradient(180deg,rgba(17,26,58,.85),rgba(17,26,58,.75));backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.08)}
+.form{display:grid;gap:12px}.form input{padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0b1330;color:var(--text)}
+.form button{margin-top:8px;padding:12px 14px;border:none;border-radius:12px;background:linear-gradient(90deg,var(--primary),#3df7e9);color:#04131a;font-weight:700;cursor:pointer}
+.help{margin-top:10px;font-size:12px;color:#9fb2d9}.error{margin-top:10px;padding:10px;border-radius:10px;background:#3b0d0d;color:#ffdede;border:1px solid #aa3333}

@@ -1,0 +1,16 @@
+body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#0b0c10;color:#eee}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:#1f2833;border-bottom:1px solid #0b0c10}
+.nav a{color:#66fcf1;margin-right:14px;text-decoration:none}.btn{padding:6px 10px;background:#45a29e;color:#021116;border-radius:10px}
+.container{padding:20px}.table{width:100%;border-collapse:collapse}.table th,.table td{padding:8px;border-bottom:1px solid #1f2833;text-align:left}
+.footer{margin-top:30px;border-top:1px solid #1f2833}.footer .footer-inner{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;color:#9da9b3}
+.alert{padding:10px;margin:10px 0;border-radius:6px}.alert-success{background:#0f5132;color:#d1e7dd}.alert-info{background:#084298;color:#cfe2ff}
+
+.card-form{max-width:720px;padding:24px;margin:12px 0 24px;background:#141a21;border:1px solid #23303a;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.field{display:flex;flex-direction:column;margin-bottom:14px}
+.field label{font-weight:600;margin-bottom:6px;color:#cfe2ff}
+.field input{padding:10px 12px;border-radius:10px;border:1px solid #2f3d48;background:#0e141a;color:#e8f1ff}
+.hint{color:#9aa8b5;font-size:12px;margin-top:6px}
+.validation{color:#ffb4b4;font-size:12px;margin-top:6px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.btn.primary{padding:10px 14px;background:#45a29e;color:#021116;border:none;border-radius:10px;cursor:pointer}
+.btn.primary:hover{filter:brightness(1.08)}

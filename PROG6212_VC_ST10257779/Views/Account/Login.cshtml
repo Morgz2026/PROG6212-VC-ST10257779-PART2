@@ -1,0 +1,40 @@
+@{
+    Layout = null;
+    ViewData["Title"] = "Login";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Varsity College • Login</title>
+    <link rel="stylesheet" href="~/css/login.css" asp-append-version="true" />
+</head>
+<body>
+    <div class="waves">
+        <div class="wave wave1"></div>
+        <div class="wave wave2"></div>
+        <div class="wave wave3"></div>
+    </div>
+    <div class="login-card">
+        <h1>Varsity College</h1>
+        <h2>Contract Monthly Claim System</h2>
+        <form asp-action="Login" method="post" class="form">
+            <label>Email</label>
+            <input type="email" name="email" required />
+            <label>Password</label>
+            <input type="password" name="password" required />
+            <button type="submit">Sign in</button>
+            <div class="help">
+                Demo users:
+                <ul>
+                    <li>lecturer@vc.ac.za / VcLecturer#1</li>
+                    <li>coordinator@vc.ac.za / VcCoordinator#1</li>
+                    <li>manager@vc.ac.za / VcManager#1</li>
+                </ul>
+            </div>
+            @if (!ViewData.ModelState.IsValid) { <div class="error">Invalid login attempt.</div> }
+        </form>
+    </div>
+</body>
+</html>

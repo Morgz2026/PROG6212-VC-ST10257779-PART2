@@ -1,0 +1,29 @@
+@model IEnumerable<dynamic>
+@{ ViewData["Title"] = "Approvals"; }
+<h2>Approvals</h2>
+@if(TempData["Message"] != null) { <div class="alert">@TempData["Message"]</div> }
+<table class="table">
+    <thead><tr><th>ApprovalId</th><th>ClaimId</th><th>Lecturer</th><th>Role</th><th>Status</th><th>Action</th></tr></thead>
+    <tbody>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Id</td>
+            <td>@item.ClaimId</td>
+            <td>@item.Lecturer</td>
+            <td>@item.Role</td>
+            <td>@item.Status</td>
+            <td>
+                <form asp-action="Approve" method="post" style="display:inline">@Html.AntiForgeryToken()
+                    <input type="hidden" name="id" value="@item.Id" />
+                    <button type="submit">Approve</button>
+                </form>
+                <form asp-action="Reject" method="post" style="display:inline">@Html.AntiForgeryToken()
+                    <input type="hidden" name="id" value="@item.Id" />
+                    <button type="submit">Reject</button>
+                </form>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>

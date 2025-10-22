@@ -1,0 +1,21 @@
+@model IEnumerable<dynamic>
+@{ ViewData["Title"] = "Claims"; }
+<h2>Claims</h2>
+<table class="table">
+    <thead><tr><th>Id</th><th>Lecturer</th><th>Year</th><th>Month</th><th>Hours</th><th>Rate</th><th>Amount</th><th>Status</th></tr></thead>
+    <tbody>
+    @foreach (var c in Model)
+    {
+        <tr>
+            <td>@c.Id</td>
+            <td>@c.Lecturer</td>
+            <td>@c.Year</td>
+            <td>@c.Month</td>
+            <td>@c.HoursWorked</td>
+            <td>@c.HourlyRate</td>
+            <td>@c.Amount</td>
+            <td>@c.Status</td>
+        </tr>
+    }
+    </tbody>
+</table>

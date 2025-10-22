@@ -1,0 +1,48 @@
+@model PROG6212_VC_ST10257779.ViewModels.ClaimForm
+@{
+    ViewData["Title"] = "Submit Claim";
+}
+<h2>Submit Claim</h2>
+
+<form asp-action="Create" method="post" class="card-form">
+    @Html.AntiForgeryToken()
+
+    <div class="field">
+        <label asp-for="LecturerName"></label>
+        <input asp-for="LecturerName" placeholder="e.g. Naledi Mokoena" />
+        <span class="validation" asp-validation-for="LecturerName"></span>
+        <small class="hint">Type the lecturer’s full name. If new, we’ll add them automatically.</small>
+    </div>
+
+    <div class="grid-2">
+        <div class="field">
+            <label asp-for="Year"></label>
+            <input asp-for="Year" />
+            <span class="validation" asp-validation-for="Year"></span>
+        </div>
+        <div class="field">
+            <label asp-for="Month"></label>
+            <input asp-for="Month" />
+            <span class="validation" asp-validation-for="Month"></span>
+        </div>
+    </div>
+
+    <div class="grid-2">
+        <div class="field">
+            <label asp-for="HoursWorked"></label>
+            <input asp-for="HoursWorked" />
+            <span class="validation" asp-validation-for="HoursWorked"></span>
+        </div>
+        <div class="field">
+            <label asp-for="HourlyRate"></label>
+            <input asp-for="HourlyRate" />
+            <span class="validation" asp-validation-for="HourlyRate"></span>
+        </div>
+    </div>
+
+    <button type="submit" class="btn primary">Submit Claim</button>
+</form>
+
+@section Scripts{
+    <partial name="_ValidationScriptsPartial" />
+}
